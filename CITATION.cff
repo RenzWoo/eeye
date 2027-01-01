@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository or its results in your work, please cite it as below.
+title: "E-EYE: Multi-Modal Refractive Error Estimation Using Short-Sequence Eccentric Photorefraction"
+authors:
+  - family-names: Alasan
+    given-names: Renzo Angelo A.
+  - family-names: Dela Vega
+    given-names: Rod Vincent B.
+  - family-names: Diones
+    given-names: Gem Nicole
+  - family-names: Macalam
+    given-names: Kent John U.
+  - family-names: Mallari
+    given-names: Roque Kyle M.
+  - family-names: Mendoza
+    given-names: Monique Antonette R.
+  - family-names: Tion
+    given-names: Cristobal
+type: software
+repository-code: "https://github.com/RenzWoo/eeye"
+abstract: >-
+  Low-cost screening prototype that estimates ocular refractive error (spherical
+  equivalent) from a 3-5 s near-infrared video of eccentric photorefraction
+  frames, fusing a temporal CNN branch over 10 frames with an MLP branch on 7
+  hand-crafted optical features. Trained on simulated eyes and evaluated on real
+  eyes from 51 eyes / 28 patients. Not a medical device; not ready for clinical
+  screening.
+keywords:
+  - refractive error
+  - eccentric photorefraction
+  - deep learning
+  - multimodal fusion
+  - global health
+  - point-of-care screening
+license: MIT

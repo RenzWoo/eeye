@@ -1,0 +1,38 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Large data / model artifacts (not part of the repo by design)
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.zip
+*.tar
+*.tar.gz
+
+# Generated simulation output and run caches (user-generated, can be huge).
+# NOTE: the curated, small artifacts under results/ ARE committed (CSVs, JSONs, small .npy).
+simulation_output*/
+results[0-9]*/
+test_results*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

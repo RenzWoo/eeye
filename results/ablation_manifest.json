@@ -1,0 +1,53 @@
+{
+  "created": "2026-12-08 05:31:23",
+  "fingerprint": "cc19e0bd35bb",
+  "dataset_folder": "/mnt/c/Users/User/Documents/E-EYE/simulation/simulation_output_1",
+  "cache_dir": "/mnt/c/Users/User/Documents/E-EYE/simulation/results141/cache/full",
+  "backbone": "MobileNetV3Small",
+  "hp": {
+    "lr": 0.001,
+    "batch": 16,
+    "head": [
+      128,
+      64
+    ],
+    "mlp": [
+      64
+    ]
+  },
+  "hp_label": "lr=0.001 bs=16 head=128-64 mlp=64-32",
+  "seeds": [
+    42
+  ],
+  "main_fs": "F7 (+crescent slope)",
+  "img_size": 96,
+  "crop": [
+    20,
+    300
+  ],
+  "T": 10,
+  "roles": {
+    "mlp_only_F5": [
+      "mlp__MLP__F5__s42__e777bd"
+    ],
+    "mlp_only_F7": [
+      "mlp__MLP__F7__s42__0c6423"
+    ],
+    "cnn_only": [
+      "cnn__MobileNetV3Small__noF__s42__a5c213"
+    ],
+    "cnn_mlp_F5": [
+      "fusion__MobileNetV3Small__F5__s42__1d7595"
+    ],
+    "cnn_mlp_F7": [
+      "fusion__MobileNetV3Small__F7__s42__c88e89"
+    ]
+  },
+  "role_labels": {
+    "mlp_only_F5": "MLP only (F5)",
+    "mlp_only_F7": "MLP only (F7)",
+    "cnn_only": "CNN only",
+    "cnn_mlp_F5": "CNN + MLP (F5)",
+    "cnn_mlp_F7": "CNN + MLP (F7)"
+  }
+}

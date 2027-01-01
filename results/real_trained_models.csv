@@ -1,0 +1,7 @@
+model,trained weights,MAE (D),±0.50 D (%),bias (D),95% LoA (D),refer sens (%),refer spec (%),AUC,MAE vs no-skill [95% CI],reading
+Baseline | mean of other patients' SE,0,"1.02 [0.76, 1.33]","35 [20, 51]",-0.00,"[-2.63, +2.63]",100,0,0.23,-,-
+Real | line on slope,2,"1.01 [0.78, 1.28]","29 [15, 45]",-0.01,"[-2.48, +2.45]",87,17,0.50,"-0.009 [-0.178, +0.150]",not distinguishable
+Real | ridge on 6 features,7,"0.91 [0.69, 1.15]","35 [22, 49]",-0.01,"[-2.26, +2.23]",87,25,0.54,"-0.110 [-0.275, +0.060]",not distinguishable
+Real | fine-tuned CNN + MLP (F7),65,"0.97 [0.74, 1.24]","27 [14, 42]",-0.08,"[-2.53, +2.37]",92,0,0.48,"-0.053 [-0.228, +0.119]",not distinguishable
+Real | fine-tuned CNN only,65,"0.95 [0.73, 1.21]","37 [21, 53]",-0.02,"[-2.33, +2.29]",92,0,0.43,"-0.069 [-0.217, +0.061]",not distinguishable
+Real | fine-tuned MLP only (F7),65,"0.97 [0.72, 1.25]","35 [20, 50]",-0.04,"[-2.46, +2.39]",97,8,0.44,"-0.052 [-0.238, +0.112]",not distinguishable

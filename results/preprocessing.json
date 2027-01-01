@@ -1,0 +1,109 @@
+{
+  "img_size": 96,
+  "crop": [
+    20,
+    300
+  ],
+  "T": 10,
+  "seed": 42,
+  "se_mean": -1.0109279155731201,
+  "se_std": 1.3406274318695068,
+  "log_cols": [
+    "pupil_diameter_mm_var",
+    "brightness_var",
+    "gradient_slope_var"
+  ],
+  "scalers": {
+    "F5 (paper)": {
+      "columns": [
+        "pupil_diameter_mm_mean",
+        "pupil_diameter_mm_var",
+        "brightness_mean",
+        "brightness_var",
+        "working_distance_mm_mean"
+      ],
+      "mean": [
+        12.337463200697101,
+        0.25481294942750277,
+        115.67216587278523,
+        3.423137088593509,
+        225.0
+      ],
+      "std": [
+        1.602508755191056,
+        0.32491137379074336,
+        21.384354056969464,
+        1.0368910096601922,
+        1.0
+      ]
+    },
+    "F7 (+crescent slope)": {
+      "columns": [
+        "pupil_diameter_mm_mean",
+        "pupil_diameter_mm_var",
+        "brightness_mean",
+        "brightness_var",
+        "working_distance_mm_mean",
+        "gradient_slope_mean",
+        "gradient_slope_var"
+      ],
+      "mean": [
+        12.337463200697101,
+        0.25481294942750277,
+        115.67216587278523,
+        3.423137088593509,
+        225.0,
+        27.096219895440008,
+        3.030727813727377
+      ],
+      "std": [
+        1.602508755191056,
+        0.32491137379074336,
+        21.384354056969464,
+        1.0368910096601922,
+        1.0,
+        13.029169546922544,
+        0.8560025134714007
+      ]
+    }
+  },
+  "test_bases": [
+    "12.png",
+    "14.png"
+  ],
+  "fingerprint": "cc19e0bd35bb",
+  "dataset_folder": "/mnt/c/Users/User/Documents/E-EYE/simulation/simulation_output_1",
+  "feature_sets": {
+    "F5 (paper)": [
+      "pupil_diameter_mm_mean",
+      "pupil_diameter_mm_var",
+      "brightness_mean",
+      "brightness_var",
+      "working_distance_mm_mean"
+    ],
+    "F7 (+crescent slope)": [
+      "pupil_diameter_mm_mean",
+      "pupil_diameter_mm_var",
+      "brightness_mean",
+      "brightness_var",
+      "working_distance_mm_mean",
+      "gradient_slope_mean",
+      "gradient_slope_var"
+    ]
+  },
+  "main_fs": "F7 (+crescent slope)",
+  "real_framing": {
+    "real_mm_per_px": 0.2336779246780029,
+    "canvas_mm_per_px": 0.0744047619047619,
+    "canvas_size": 320,
+    "vfov_deg": 41.0,
+    "real_height_px": 720,
+    "assumed_working_distance_mm": 225.0
+  },
+  "wd_valid_mm": [
+    150.0,
+    350.0
+  ],
+  "wd_fallback": 225.0,
+  "pretrained": true
+}
